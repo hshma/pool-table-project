@@ -2,7 +2,7 @@
 
 A pool table I designed and machined for my Grade 12 term project.
 
-![View 1](/Images/iso-1.jpeg)![View 2](/Images/iso-2.jpeg)
+<img src="/Images/iso-1.jpeg" alt="View 1" width="300"> <img src="/Images/iso-2.jpeg" alt="View 2" width="300">
 
 Fabrication Techniques:
 
