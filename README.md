@@ -26,6 +26,4 @@ To machine the triangle, use square stock, the cutter should machine the inside 
 
 All pieces (barring the ball funnel) were designed to be machined with available cutter sizes in mind, all my machining was done on manual mills/lathes except for the triangle which would be practically impossible to machine maually. The ball funnel with have to be 3D printed as, as far as I know, it would be impossible to machine.
 
-*All of these drawings/models are up to date except for the dowel system which was changed to include a smaller through hole to allow the press-fit dowels to be punched out*
-
-*Photo's will also be added when I get a chance*
+*All of these drawings/models are up to date except for the dowel system which was changed to include a smaller through hole in the bottom plate to allow the press-fit dowels to be punched out*
